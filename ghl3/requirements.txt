@@ -1,0 +1,4 @@
+flask>=3.0,<4.0
+requests>=2.31
+# Production WSGI server (optional but recommended):
+gunicorn>=21.2

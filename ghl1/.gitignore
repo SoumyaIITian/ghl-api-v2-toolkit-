@@ -1,0 +1,7 @@
+# Secrets and stored tokens — never commit these
+.env
+ghl-tokens.json
+
+# Node
+node_modules/
+npm-debug.log*

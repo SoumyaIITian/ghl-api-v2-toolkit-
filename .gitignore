@@ -1,0 +1,8 @@
+.env
+*.token.json
+ghl3-token.json
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/

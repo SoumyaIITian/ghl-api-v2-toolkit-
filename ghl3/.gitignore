@@ -1,0 +1,9 @@
+# Secrets and rotating tokens — never commit
+.env
+ghl3-token.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
